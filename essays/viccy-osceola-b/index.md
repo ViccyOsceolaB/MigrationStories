@@ -109,13 +109,13 @@ I never knew what my mother’s experience was being in a new, and definitely no
 
 ### Primary sources
 
-Osceola, Madeline. “Oral History Recording and Transcription.,” . Viccy Osceola Benard, 24 Oct. 2026.
+Osceola, Madeline. 2026. “Oral History Recording and Transcription.,” . Aired October 24, on Viccy Osceola Benard.
 
-Poetry Foundation. “Poetry Foundation.” Poetry Foundation, 2014, www.poetryfoundation.org/poems/57881/trail-of-tears-our-removal. Accessed 20 Nov. 2026.
+Poetry Foundation. 2014. “Poetry Foundation.” Poetry Foundation. https://www.poetryfoundation.org/poems/57881/trail-of-tears-our-removal.
 
-“The School Days of an Indian Girl..” Upenn.Edu, 2026, digital.library.upenn.edu/women/zitkala-sa/stories/school.html. Accessed 20 Nov. 2026.
+Upenn.Edu. 2026. “The School Days of an Indian Girl..” https://digital.library.upenn.edu/women/zitkala-sa/stories/school.html.
 
-Yezierska, Anzia, 1880?-1970. “Children of Loneliness.” Gutenberg.Org, 2023, www.gutenberg.org/cache/epub/71361/pg71361-images.html. Accessed 20 Nov. 2026.
+Yezierska, Anzia, 1880?-1970. 2023. “Children of Loneliness.” Gutenberg.Org. https://www.gutenberg.org/cache/epub/71361/pg71361-images.html.
 
 ### Secondary sources
 
