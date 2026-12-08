@@ -98,7 +98,7 @@ This section explores how your family member identifies, their community, and th
 
 ## What this project taught me 
 
-I never knew what my mother’s experience was being in a new, and definitely not 'why' we moved there. Interviewing my mother allowed me to explore the life my she lived, not as parent but as a person. Sometimes, we may never learn of the lives of our family members. The times we’re able, however, allow us to have a deeper connection or understanding of family. This project as allowed me to reflect more on Indigenous identity. Like how my mother felt in society and how our history impacts our discissions, especially to where we choose to go and live. 
+I never knew what my mother’s experience was being in a new city, and definitely not 'why' we moved there. Interviewing my mother allowed me to explore the life my she lived, not as parent but as a person. Sometimes, we may never learn of the lives of our family members. The times we’re able, however, allow us to have a deeper connection or understanding of family. This project as allowed me to reflect more on Indigenous identity. Like how my mother felt in society and how our history impacts our discissions, especially to where we choose to go and live. 
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
