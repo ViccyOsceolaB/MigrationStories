@@ -109,7 +109,10 @@ This concluding section addresses your experience of doing this project. What di
 
 ### Primary sources
 
-Last name, First name. Oral history interview. Interviewed by Your Name. City, Month Day, Year.
+Osceola, Madeline. “Oral History Recording and Transcription.,” . Viccy Osceola Benard, 24 Oct. 2026.
+Poetry Foundation. “Poetry Foundation.” Poetry Foundation, 2014, www.poetryfoundation.org/poems/57881/trail-of-tears-our-removal. Accessed 20 Nov. 2026.
+“The School Days of an Indian Girl..” Upenn.Edu, 2026, digital.library.upenn.edu/women/zitkala-sa/stories/school.html. Accessed 20 Nov. 2026.
+Yezierska, Anzia, 1880?-1970. “Children of Loneliness.” Gutenberg.Org, 2023, www.gutenberg.org/cache/epub/71361/pg71361-images.html. Accessed 20 Nov. 2026.
 
 ### Secondary sources
 
