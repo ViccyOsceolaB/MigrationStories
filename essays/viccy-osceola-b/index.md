@@ -47,7 +47,7 @@ lead-image-caption: "Photo of Madeline with her younger siblings."
 
 My mother, Madeline Osceola, had once upon a time moved across Florida into the capital, Tallahassee. 8 hours, almost 500 miles, away from family, friends, and where she’s always been. Although, only residing there for short period of time, from the perspective of her and our family, it was long and challenging but the experiences my mother had was transformative. Living within a family as tight knitted as ours, this long distance between each other felt unnatural. Moreover, through the lens of an Indigenous person to leave the reservation, to be far from community, outstates or across state, to be from where our ancestors had dug our roots there grows a noticeable emptiness.  Homesickness is a disease that can never be cured, but my mother prevailed during the time she spent in a new city.
 
-## Subheader 1: The Journey Historical context and impacts (4-8 words)
+## In the Wider Perspective
 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
