@@ -95,9 +95,9 @@ This sample paragraph describes the journey as a whole. Draw upon your oral hist
 This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## Subheader 5: What this project taught me 
+## What this project taught me 
 
-This concluding section addresses your experience of doing this project. What did you learn as a result of interviewing a family member? How does this affect your thoughts about your family, migration, and US history and society? A student would write about 70 to 85 words here.
+I never knew what my mother’s experience was being in a new, and definitely not why we moved there. Interviewing my mother allowed me to explore the life my she lived, not as parent but as a person. Sometimes, we may never learn of the lives of our family members. The times we’re able, however, allow us to have a deeper connection or understanding of family. This project as allowed me to reflect more on Indigenous identity. Like how my mother felt in society and how our history impacts our discissions, especially to where we choose to go and live. 
 
 {% comment %}
   OPTIONAL highlighted quotation from the oral history. Paste this where you want it:
