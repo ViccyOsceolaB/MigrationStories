@@ -75,7 +75,7 @@ In the end, we did move despite the odd situation that rushed our migration acro
 
 
 
-## Subheader 3:  Meaningful object, song, food 
+## The Meaningful tradition and object
 
  {% include essay/figure.html
   image="images/Basket-photo.png"
@@ -85,7 +85,7 @@ In the end, we did move despite the odd situation that rushed our migration acro
 
  This section describes a particular object, song, recipe, or tradition that is significant for your family migration story. Describe this item using language that evokes touch, smell, sound, sight. Describe any emotions it inspires for your family relating to the migraiton experience -- what was left behind, the journey itself, building a new life, creating new conmmunity? How does this evoke the meaning your family attaches to their migraiton story? If you cite any class materials or seconary sources, be sure to use Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
-## Subheader 4: 4-8 words Identity and Place in Society
+## Her Seminole Identity and Place in Society
 
 {% include essay/figure.html
   image="images/Parade.jpeg"
