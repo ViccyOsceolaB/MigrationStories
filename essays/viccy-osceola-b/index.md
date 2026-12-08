@@ -52,7 +52,7 @@ My mother, Madeline Osceola, had once upon a time moved across Florida into the 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## Subheader 2: Personal context and impact on family (4-8 words)
+## Personal context and impact on family (4-8 words)
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
@@ -69,9 +69,10 @@ This section draws upon secondary sources and class materials to explain how the
   caption="Madeline Osceola speaking of her family's concern for her move. Interviewed by Viccy Osceola B., in ABQ and FL over Zoom, on October 24, 2026."
 %}
 
-Use a sentence or two to introduce the clip and explain why you chose it.
+My mother, Madeline, is no stranger to moving from place to another, practically all-over south Florida. Coming from different counties, reservations, and cities. This carried on like tradition from her family to when she began her own family. From Miami to palm beach, that’s all we’ve ever known and where we always thought we were going to be. At least to me at the time. My mother had told me of an old dream that pulled her to Tallahassee. A place where she once planned her life around. As she had mentioned our interview, her motivations started with plans for college, then to experience her childhood again as she’d visit the capital from time to time when she was younger.
 
-This sample paragraph describes the journey as a whole. Draw upon your oral history to discuss the personal goals for the family members moving to a different geographic area. Were there personal push (motivations to leave), pull (motivations to move to the destination), or chain migration (family/community connections) factors for migration? What specific opportunities, challenges, disruptions, changes resulted for specific famliy members? How did it meet expectations or require adjustments? Be as specific as you can.  Cite relevant class sources explains how this relates to broader patterns of migration history using  Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+In the end, we did move despite the odd situation that rushed our migration across state.  At the time my mother moved separately from us as we, then, had begun to live in two separate households. From what Madeline had described of her experience, she struggled with being separated from family, expressing identity, and a sense of loss. Similar to the story of “The School Days of an Indian Girl”, my mother too arrived in a wonderful place, where she held fond memories of and dreamed about. Yet, she instead arrived stressed and exhausted. Moreover, she was overcome with the reality of not having the support of family and community. This greatly worried our family because having eachother is an outstanding aspect of our tribe. The Seminole and Miccosukee people are primarily located in South Florida. This is, historically, due to our forced migration deeper south and into the everglades after the Indian Removal Act in 1830 and the Seminole war (Fl.Gov 2024). Subsequently, this made it uncomfortable for for my mother to expose herself as Seminole as she had no familiar community in Tallahassee. 
+
 
 
 ## Subheader 3:  Meaningful object, song, food 
