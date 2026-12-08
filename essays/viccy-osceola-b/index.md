@@ -116,4 +116,5 @@ Yezierska, Anzia, 1880?-1970. “Children of Loneliness.” Gutenberg.Org, 2023,
 
 ### Secondary sources
 
-List the articles, books, and class readings you cited, in Chicago style.
+Fl.Gov. 2024. “Seminole History - Florida Department of State.” https://dos.fl.gov/florida-facts/kids/seminole-history/.
+Leong, Karen. “Indian Removal Act, 2nd Seminole War 1835-1842.” US Immigration History, NATV450, University of New Mexico, 2026.
