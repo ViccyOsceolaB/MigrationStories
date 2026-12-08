@@ -52,7 +52,7 @@ My mother, Madeline Osceola, had once upon a time moved across Florida into the 
 This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## Personal context and impact on family
+## Background and Impact on Family
 
 {% comment %}
   AUDIO: replace the file name below with your MP3, uploaded to the "audio" folder.
@@ -75,7 +75,7 @@ In the end, we did move despite the odd situation that rushed our migration acro
 
 
 
-## The Meaningful tradition and object
+## The Meaningful Tradition and Object
 
  {% include essay/figure.html
   image="images/Basket-photo.png"
@@ -96,7 +96,7 @@ In the end, we did move despite the odd situation that rushed our migration acro
 This section explores how your family member identifies, their community, and their sense of belonging. Describe the ways they identify-- as American, as multicultural, as multihyphenate, as an immigrant, etc.  Where do they describe as home, community? What meaning do they apply to where they currently live? Discuss how these ways of identifying and belonging relate to their personal experiences and other migraiton stories we have discussed in class.  Be sure to cite the references to the other stories in this section using Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
 
 
-## What this project taught me 
+## What This Project Taught Me 
 
 I never knew what my mother’s experience was being in a new city, and definitely not 'why' we moved there. Interviewing my mother allowed me to explore the life my she lived, not as parent but as a person. Sometimes, we may never learn of the lives of our family members. The times we’re able, however, allow us to have a deeper connection or understanding of family. This project as allowed me to reflect more on Indigenous identity. Like how my mother felt in society and how our history impacts our discissions, especially to where we choose to go and live. 
 
