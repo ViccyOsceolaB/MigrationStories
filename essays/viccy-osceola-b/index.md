@@ -45,7 +45,7 @@ lead-image-caption: "Photo of Madeline with her younger siblings."
   ============================================================
 {% endcomment %}
 
-Madeline Osceola, my mother, had moved across the state of Florida into the capital, Tallahassee. Although only resideing there for short period of time, from the perspective of her and our family, this time was definitely long enough. As tight-knitted our family is, this long distance between each other felt unnatural, uncomfortable almost. My mother experience there was unbeknownst to me, that is, until this interview. She had expressed the difficultly of it all as she was separated from both her immediate and extended family. Yet, she expressed no regret, just slight guilt and incompleteness being a long way from home.
+My mother, Madeline Osceola, had once upon a time moved across Florida into the capital, Tallahassee. 8 hours, almost 500 miles, away from family, friends, and where she’s always been. Although, only residing there for short period of time, from the perspective of her and our family, it was long and challenging but the experiences my mother had was transformative. Living within a family as tight knitted as ours, this long distance between each other felt unnatural. Moreover, through the lens of an Indigenous person to leave the reservation, to be far from community, outstates or across state, to be from where our ancestors had dug our roots there grows a noticeable emptiness.  Homesickness is a disease that can never be cured, but my mother prevailed during the time she spent in a new city.
 
 ## Subheader 1: The Journey Historical context and impacts (4-8 words)
 
