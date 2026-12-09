@@ -94,7 +94,7 @@ However, she continued to practice Seminole culture within her own home. In her 
 {% include essay/figure.html
   image="images/Parade.jpeg"
   alt="Placeholder for an archival photograph"
-  caption="Sample placeholder. Describe the archival image, how it relates to other migration stories, and cite its source."
+  caption="Picture of my mother in a parade with little Ms. & Mr. Seminole. Photo of a Photo taken in 2016. "
 %}
 
 During our interview, Madeline had a expressed her strong sense of identity and how her struggle with it during her time in Tallahassee. Before an American and before anything else, she is Seminole. As a Seminole tribal member, community is key part of her identity. and where there is community there is home which is what had influenced my mother to move back home. in the time she worked and lived on the reservation there was a sense of safety and belonging as on the reservation, other than the accessible amenities, there’s people who she knows, that know her and are just like her. Additionally, land is a strong part of her identity as well. She shares in our interview that as a Seminole and Miccosukee descendant “they uphold that responsibility to take care of this land and protect it. And it's been like that for generations and generations. So, it’s basically embedded in inside of us that this is our homeland and it's our job to protect it” (Osceola, 2026).  
