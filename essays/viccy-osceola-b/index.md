@@ -49,7 +49,7 @@ My mother, Madeline Osceola, had once upon a time moved across Florida into the 
 
 ## In the Wider Perspective
 
-This section draws upon secondary sources and class materials to explain how the fmaily migration journey relates to the wider history of migration. What broader economic, political, or social developments globally and locally motivated the decision to migrate?  What specific economic, political, and/or social factors encouraged your family to choose a particular destination? Be sure to draw on class readings and other secondary sources here and cite them in Chicago author-date style (author last name, year of publication) with complete citation listed in References section below. 
+In Madeline’s migration story, why she moved to Tallahassee from all the way south was originally planned to live out a long desire she had of experiencing life in that city she often visited in her childhood. Although this migration wasn’t considerably necessary, or motivated for any economic, political, and/or social factors, like for example, the Ravinsky family, a Jewish family who migrated to America to escape from Russia where their people faced years of suppression for their Jewish identity (Yezierska, 2023). Rather, my mother’s story relates to the wider history of immigration in America through the reflection of Indigenous migration history, the expression of culture and finding identity in a new place, and separation between family. 
 
 
 ## Background and Impact on Family
